@@ -6,7 +6,7 @@
 
 Wayback Machine веб-архів публікації:
 - https://web.archive.org/web/20260819165459/https://film-reviews.com.ua/ictv
-- https://web.archive.org/web/20260819165732/https://film-reviews.com.ua/review/319
+- https://web.archive.org/web/20260819194457/https://film-reviews.com.ua/review/319
 
 
 © 2026 Клуб вінтажного кіно. Рецензії, огляди фільмів і серіалів. https://film-reviews.com.ua
